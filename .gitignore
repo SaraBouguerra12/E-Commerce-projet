@@ -1,0 +1,29 @@
+# Fichiers compilés
+target/
+*.class
+*.jar
+*.war
+
+# Logs
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Frontend
+node_modules/
+build/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensible
+application.properties
+*.env
